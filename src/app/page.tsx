@@ -17,7 +17,7 @@ const DATA = {
   timeline: [
     { time: "असार १६ (June 30)", event: "Saipata Ceremony", eventNep: "साइपाटा", },
     { time: "असार १७ (July 1) - 11:00 AM", event: "Janti Welcome", eventNep: "जन्ती", },
-    { time: "12:30 PM", event: "Vivah Ceremony", eventNep: "विवाह संस्कार", },
+    { time: "11:30 PM", event: "Wedding Ceremony", eventNep: "विवाह संस्कार", },
     { time: "03:00 PM", event: "Bhoj & Saanjh", eventNep: "भोज", },
   ],
   gallery: [
