@@ -1,26 +1,80 @@
 @import "tailwindcss";
 
+/* ==========================================
+   MINIMALIST EDITORIAL PALETTE & TOKENS
+   ========================================== */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #FCFAF6;   /* Soft, warm paper cream */
+  --foreground: #1C1B18;   /* Deep charcoal ink */
+  --crimson:    #8A2E2B;   /* Organic madder-root terracotta red */
+  --saffron:    #B39256;   /* Matte muted brass gold */
+  --gray-border: #E8E2D5;  /* Extremely light separator line */
+  --ivory:      #FCFAF6;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  --color-background:        var(--background);
+  --color-foreground:        var(--foreground);
+  --color-crimson:           var(--crimson);
+  --color-saffron:           var(--saffron);
+  --color-border-light:      var(--gray-border);
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --font-serif:   var(--font-tiro), Georgia, serif;
+  --font-sans:    var(--font-mukta), system-ui, -apple-system, sans-serif;
 }
 
 body {
-  background: var(--background);
+  background-color: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+}
+
+/* Elegant fade-in for section entrances on load */
+@keyframes elegant-fade {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in-section {
+  animation: elegant-fade 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Editorial layout separator line */
+.divider-line {
+  height: 1px;
+  background-color: var(--gray-border);
+  position: relative;
+}
+
+.divider-line::after {
+  content: "✦";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  background-color: var(--background);
+  padding: 0 10px;
+  color: var(--saffron);
+  font-size: 0.75rem;
+}
+
+/* Custom scrollbar to blend with the cream/paper theme */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--gray-border);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--saffron);
 }
