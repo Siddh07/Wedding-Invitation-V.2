@@ -174,7 +174,6 @@ export default function Home() {
                 <h4 className="font-serif text-base font-semibold text-foreground mt-0.5">
                   {item.event} <span className="text-xs font-normal text-foreground/60 italic ml-1">({item.eventNep})</span>
                 </h4>
-                <p className="text-xs text-foreground/70 leading-relaxed mt-1">{item.desc}</p>
               </div>
             ))}
           </div>
